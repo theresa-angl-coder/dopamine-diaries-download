@@ -1,9 +1,10 @@
 # Dopamine Diaries – Download
 
-Tagebuch zur ADHS-Medikation für Mac und Windows. Täglich kurz eintragen, dazu Puls, Schlaf und Sport von der Uhr
-(Garmin, Datei-Import oder ganz ohne Uhr). Daraus entstehen Graphen und ein kurzer Bericht für die Ärztin.
+**Wirkt mein ADHS-Medikament, und was macht es mit mir?** Dopamine Diaries ist ein Tagebuch zur ADHS-Medikation für Mac und Windows.
+Du beantwortest jeden Tag ein paar kurze Fragen, dazu kommen Puls, Schlaf und Sport von deiner Uhr
+(Garmin, andere Uhren über intervals.icu, Datei-Import oder ganz ohne Uhr). Daraus entstehen Graphen und ein kurzer Bericht für die Ärztin.
 
-**Deine Daten bleiben auf deinem Rechner.** Die App schickt nichts an fremde Server (außer an Garmin, wenn du das einschaltest).
+**Deine Daten bleiben auf deinem Rechner.** Die App schickt nichts an fremde Server, außer an Garmin oder intervals.icu, wenn du das einschaltest.
 
 ## ⬇️ Herunterladen
 
@@ -19,7 +20,7 @@ Dort unter „Assets“ die passende Datei anklicken – ein GitHub-Konto brauch
 
 Welcher Mac? Apfel-Menü → **Über diesen Mac**: „Chip Apple …“ → Apple-Chip-Version, „Prozessor Intel …“ → Intel-Version.
 
-`Anleitung.pdf` erklärt Installation und Einrichtung.
+`Anleitung.pdf` erklärt Installation und Einrichtung auf einer Seite.
 
 ## Installieren
 
@@ -29,6 +30,16 @@ Bietet der Mac nur „Abbrechen“ an: **Systemeinstellungen → Datenschutz & S
 
 **Windows:** Setup starten. Erscheint „Der Computer wurde durch Windows geschützt“:
 **Weitere Informationen → Trotzdem ausführen**. Admin-Rechte braucht es nicht.
+
+## Einrichten
+
+Beim ersten Start führt ein Assistent durch fünf kurze Schritte: Name, Medikament (Dosis, seit wann),
+Wirkungen, Uhr und Optionales (Zyklus, Gewicht, Projekt). Alles lässt sich später unter Einstellungen ändern.
+
+## Feedback
+
+Das Programm ist noch ein Experiment – ich freue mich über Feedback, Verbesserungsvorschläge oder Fragen:
+in der App oben rechts auf **Feedback** oder per Mail an **theresa-angl@outlook.de**.
 
 ---
 
